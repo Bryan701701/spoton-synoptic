@@ -1,14 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-11-29T04:00:01Z",
+  "fetched_at": "2026-11-29T04:15:01Z",
   "issued": "Issued at: 00:15 (UTC) on Sun 29 Nov 2026",
   "valid": "For the period 06:00 (UTC) on Sun 29 Nov 2026 to 06:00 (UTC) on Mon 30 Nov 2026",
   "general_synopsis": "High Iberia 1025 expected south Biscay 1030 by 1800 Sunday",
   "areas": {
     "Viking": {
       "text": "Wind\nSoutheasterly gale 8 to storm 10, veering southwesterly 4 to 6.\nSea state\nVery rough or high becoming rough.\nWeather\nRain, thundery showers later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n04:01 (UTC) on Sat 28 Nov 2026\nGale force 8 backing southeasterly soon, increasing storm force 10 later",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nSoutheasterly storm force 10 decreasing severe gale force 9 imminent, decreasing gale force 8 soon",
       "wind": "Southeasterly gale 8 to storm 10, veering southwesterly 4 to 6.",
       "sea_state": "Very rough or high becoming rough.",
       "weather": "Rain, thundery showers later.",
@@ -16,7 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nSoutheasterly gale 8 to storm 10, veering southwesterly 4 to 6.\nSea state\nVery rough or high becoming rough.\nWeather\nRain, thundery showers later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n04:01 (UTC) on Sat 28 Nov 2026\nGale force 8 backing southeasterly soon, increasing storm force 10 later",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nSoutheasterly storm force 10 decreasing severe gale force 9 imminent, decreasing gale force 8 soon",
       "wind": "Southeasterly gale 8 to storm 10, veering southwesterly 4 to 6.",
       "sea_state": "Very rough or high becoming rough.",
       "weather": "Rain, thundery showers later.",
@@ -24,7 +24,7 @@
     },
     "South Utsire": {
       "text": "Wind\nSoutheasterly 7 to severe gale 9, veering southwesterly 4 to 6.\nSea state\nVery rough occasionally high, becoming moderate or rough.\nWeather\nRain, showers later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sat 28 Nov 2026\nSoutheasterly severe gale force 9 continuing",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nSoutheasterly severe gale force 9 decreasing gale force 8 imminent",
       "wind": "Southeasterly 7 to severe gale 9, veering southwesterly 4 to 6.",
       "sea_state": "Very rough occasionally high, becoming moderate or rough.",
       "weather": "Rain, showers later.",
@@ -32,7 +32,6 @@
     },
     "Forties": {
       "text": "Wind\nIn east, southeasterly 7 to severe gale 9, veering southwesterly 4 to 6. In west, southerly or southwesterly 4 to 6.\nSea state\nIn east, very rough occasionally high, becoming moderate or rough. in west, rough or very rough becoming moderate or rough.\nWeather\nIn east, rain, showers later. In west, rain or showers.\nVisibility\nIn east, good, occasionally poor. In west, good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sat 28 Nov 2026\nSoutheasterly severe gale force 9 decreasing gale force 8 imminent",
       "wind": "In east, southeasterly 7 to severe gale 9, veering southwesterly 4 to 6. In west, southerly or southwesterly 4 to 6.",
       "sea_state": "In east, very rough occasionally high, becoming moderate or rough. in west, rough or very rough becoming moderate or rough.",
       "weather": "In east, rain, showers later. In west, rain or showers.",
@@ -61,7 +60,6 @@
     },
     "Dogger": {
       "text": "Wind\nSouth 6 to gale 8 , veering west or southwest 4 to 6.\nSea state\nRough or very rough becoming moderate.\nWeather\nRain or showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sat 28 Nov 2026\nSoutherly severe gale force 9 now decreased gale force 8",
       "wind": "South 6 to gale 8 , veering west or southwest 4 to 6.",
       "sea_state": "Rough or very rough becoming moderate.",
       "weather": "Rain or showers.",
@@ -69,7 +67,6 @@
     },
     "Fisher": {
       "text": "Wind\nSoutheast 6 to gale 8 veering southwest 4 to 6.\nSea state\nRough or very rough becoming moderate.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:57 (UTC) on Sat 28 Nov 2026\nSoutheasterly gale force 8 continuing",
       "wind": "Southeast 6 to gale 8 veering southwest 4 to 6.",
       "sea_state": "Rough or very rough becoming moderate.",
       "weather": "Rain.",
@@ -77,7 +74,6 @@
     },
     "German Bight": {
       "text": "Wind\nSoutheast 6 to gale 8 veering southwest 4 to 6.\nSea state\nModerate or rough becoming slight or moderate.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:57 (UTC) on Sat 28 Nov 2026\nSoutheasterly gale force 8 continuing",
       "wind": "Southeast 6 to gale 8 veering southwest 4 to 6.",
       "sea_state": "Moderate or rough becoming slight or moderate.",
       "weather": "Rain.",
@@ -141,6 +137,7 @@
     },
     "FitzRoy": {
       "text": "Wind\nIn southeast, northwesterly veering northeasterly, 3 to 5, becoming variable 4 or less later. In northwest, southwesterly 5 to 7.\nSea state\nIn southeast, rough. in northwest, rough or very rough.\nWeather\nIn southeast, rain. In northwest, showers.\nVisibility\nIn southeast, good, occasionally poor. In northwest, good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nSouthwesterly gale force 8 expected later",
       "wind": "In southeast, northwesterly veering northeasterly, 3 to 5, becoming variable 4 or less later. In northwest, southwesterly 5 to 7.",
       "sea_state": "In southeast, rough. in northwest, rough or very rough.",
       "weather": "In southeast, rain. In northwest, showers.",
@@ -170,6 +167,7 @@
     },
     "Irish Sea": {
       "text": "Wind\nSouthwesterly 5 to 7.\nSea state\nSlight or moderate becoming moderate or rough.\nWeather\nShowers, perhaps thundery.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nSouthwesterly gale force 8 expected later",
       "wind": "Southwesterly 5 to 7.",
       "sea_state": "Slight or moderate becoming moderate or rough.",
       "weather": "Showers, perhaps thundery.",
@@ -177,7 +175,7 @@
     },
     "Shannon": {
       "text": "Wind\nSouth or southwest 5 to 7, occasionally gale 8 at first, increasing 7 or gale 8 later.\nSea state\nRough or very rough.\nWeather\nThundery showers, rain later.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:55 (UTC) on Sat 28 Nov 2026\nGale now ceased but southwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nGale now ceased, but southwesterly gale force 8 expected later",
       "wind": "South or southwest 5 to 7, occasionally gale 8 at first, increasing 7 or gale 8 later.",
       "sea_state": "Rough or very rough.",
       "weather": "Thundery showers, rain later.",
@@ -185,7 +183,7 @@
     },
     "Rockall": {
       "text": "Wind\nSouth or southwest 5 to 7, occasionally gale 8 at first, increasing 7 or gale 8 later.\nSea state\nVery rough.\nWeather\nThundery showers, rain later.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:57 (UTC) on Sat 28 Nov 2026\nGale now ceased but southwesterly gale force 8 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nGale now ceased, but southerly gale force 8 expected later",
       "wind": "South or southwest 5 to 7, occasionally gale 8 at first, increasing 7 or gale 8 later.",
       "sea_state": "Very rough.",
       "weather": "Thundery showers, rain later.",
@@ -216,7 +214,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nSoutheasterly 7 or gale 8 at first in northeast, otherwise southerly or southwesterly 4 to 6, increasing 6 or 7.\nSea state\nRough or very rough, occasionally high at first and moderate later in south.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sat 28 Nov 2026\nSoutheasterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Sun 29 Nov 2026\nGale now ceased, but southerly gale force 8 expected later",
       "wind": "Southeasterly 7 or gale 8 at first in northeast, otherwise southerly or southwesterly 4 to 6, increasing 6 or 7.",
       "sea_state": "Rough or very rough, occasionally high at first and moderate later in south.",
       "weather": "Rain or showers.",
