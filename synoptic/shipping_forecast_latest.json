@@ -1,14 +1,13 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-11-30T22:00:02Z",
+  "fetched_at": "2026-11-30T22:15:01Z",
   "issued": "Issued at: 17:25 (UTC) on Mon 30 Nov 2026",
   "valid": "For the period 18:00 (UTC) on Mon 30 Nov 2026 to 18:00 (UTC) on Tue 01 Dec 2026",
   "general_synopsis": "Low mid-Atlantic 982, moving rather quickly northeast, expected Southeast Iceland 967 by midday tomorrow",
   "areas": {
     "Viking": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, occasionally gale 8 at first.\nSea state\nVery rough becoming rough.\nWeather\nRain.\nVisibility\nModerate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Mon 30 Nov 2026\nSoutherly severe gale force 9 decreasing gale force 8 imminent",
       "wind": "Southerly or southwesterly 5 to 7, occasionally gale 8 at first.",
       "sea_state": "Very rough becoming rough.",
       "weather": "Rain.",
@@ -24,7 +23,6 @@
     },
     "South Utsire": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, occasionally gale 8 at first.\nSea state\nRough or very rough, becoming rough.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Mon 30 Nov 2026\nSoutherly gale force 8 continuing",
       "wind": "Southerly or southwesterly 5 to 7, occasionally gale 8 at first.",
       "sea_state": "Rough or very rough, becoming rough.",
       "weather": "Rain.",
@@ -32,7 +30,6 @@
     },
     "Forties": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, occasionally gale 8 at first.\nSea state\nRough or very rough, becoming rough.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:49 (UTC) on Mon 30 Nov 2026\nSoutherly gale force 8 continuing",
       "wind": "Southerly or southwesterly 5 to 7, occasionally gale 8 at first.",
       "sea_state": "Rough or very rough, becoming rough.",
       "weather": "Rain.",
@@ -61,7 +58,7 @@
     },
     "Dogger": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, occasionally gale 8 at first.\nSea state\nModerate or rough.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Sun 29 Nov 2026\nSoutherly gale force 8 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Mon 30 Nov 2026\nGale force 8 now veered southwesterly",
       "wind": "Southerly or southwesterly 5 to 7, occasionally gale 8 at first.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain.",
@@ -83,6 +80,7 @@
     },
     "Humber": {
       "text": "Wind\nSouth or southwest 5 to 7.\nSea state\nModerate or rough.\nWeather\nOccasional rain.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Mon 30 Nov 2026\nSouthwesterly gale force 8 imminent",
       "wind": "South or southwest 5 to 7.",
       "sea_state": "Moderate or rough.",
       "weather": "Occasional rain.",
@@ -133,7 +131,7 @@
     },
     "FitzRoy": {
       "text": "Wind\nIn southeast, southerly or southwesterly 4 to 6, but variable 2 to 4 in southeast. In northwest, southwesterly 5 to 7, occasionally gale 8 later.\nSea state\nIn southeast, moderate or rough, but rough or very rough at first in north. in northwest, rough or very rough.\nWeather\nIn southeast, occasional rain. In northwest, rain.\nVisibility\nIn southeast, good, occasionally moderate. In northwest, moderate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly gale force 8 expected soon",
       "wind": "In southeast, southerly or southwesterly 4 to 6, but variable 2 to 4 in southeast. In northwest, southwesterly 5 to 7, occasionally gale 8 later.",
       "sea_state": "In southeast, moderate or rough, but rough or very rough at first in north. in northwest, rough or very rough.",
       "weather": "In southeast, occasional rain. In northwest, rain.",
@@ -144,7 +142,7 @@
     },
     "Sole": {
       "text": "Wind\nSouthwesterly 5 to 7, occasionally gale 8.\nSea state\nVery rough.\nWeather\nRain.\nVisibility\nModerate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Sun 29 Nov 2026\nSouthwesterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly gale force 8 expected soon",
       "wind": "Southwesterly 5 to 7, occasionally gale 8.",
       "sea_state": "Very rough.",
       "weather": "Rain.",
@@ -152,7 +150,6 @@
     },
     "Lundy": {
       "text": "Wind\nSouthwesterly 5 to 7, occasionally gale 8.\nSea state\nRough or very rough.\nWeather\nRain.\nVisibility\nModerate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n09:49 (UTC) on Mon 30 Nov 2026\nSouthwesterly gale force 8 continuing",
       "wind": "Southwesterly 5 to 7, occasionally gale 8.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain.",
@@ -160,7 +157,6 @@
     },
     "Fastnet": {
       "text": "Wind\nSouthwesterly 5 to 7, occasionally gale 8.\nSea state\nRough or very rough.\nWeather\nRain.\nVisibility\nModerate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n09:49 (UTC) on Mon 30 Nov 2026\nSouthwesterly gale force 8 continuing",
       "wind": "Southwesterly 5 to 7, occasionally gale 8.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain.",
@@ -168,7 +164,6 @@
     },
     "Irish Sea": {
       "text": "Wind\nSouthwesterly 5 to 7, occasionally gale 8.\nSea state\nRough or very rough, becoming moderate or rough.\nWeather\nRain.\nVisibility\nModerate or poor, occasionally good.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Mon 30 Nov 2026\nGale force 8 now veered southwesterly",
       "wind": "Southwesterly 5 to 7, occasionally gale 8.",
       "sea_state": "Rough or very rough, becoming moderate or rough.",
       "weather": "Rain.",
@@ -176,7 +171,7 @@
     },
     "Shannon": {
       "text": "Wind\nIn southeast, southwesterly 5 to 7, occasionally gale 8 later. In northwest, southerly or southwesterly 5 to 7, veering westerly or northwesterly 4 to 6 later.\nSea state\nIn southeast, very rough. in northwest, rough or very rough.\nWeather\nIn southeast, rain. In northwest, rain or showers.\nVisibility\nIn southeast, moderate or poor, occasionally good. In northwest, moderate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:55 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly gale force 8 expected soon",
       "wind": "In southeast, southwesterly 5 to 7, occasionally gale 8 later. In northwest, southerly or southwesterly 5 to 7, veering westerly or northwesterly 4 to 6 later.",
       "sea_state": "In southeast, very rough. in northwest, rough or very rough.",
       "weather": "In southeast, rain. In northwest, rain or showers.",
