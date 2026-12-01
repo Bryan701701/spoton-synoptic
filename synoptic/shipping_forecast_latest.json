@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-01T09:45:02Z",
+  "fetched_at": "2026-12-01T10:00:02Z",
   "issued": "Issued at: 05:05 (UTC) on Tue 01 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Tue 01 Dec 2026 to 06:00 (UTC) on Wed 02 Dec 2026",
   "general_synopsis": "Low Bailey 977 expected 350 miles northeast of Iceland 958 by midnight tonight",
@@ -72,6 +72,7 @@
     },
     "German Bight": {
       "text": "Wind\nSouthwest 5 to 7, perhaps gale 8 later.\nSea state\nRough, occasionally moderate in southeast.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:48 (UTC) on Tue 01 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "Southwest 5 to 7, perhaps gale 8 later.",
       "sea_state": "Rough, occasionally moderate in southeast.",
       "weather": "Occasional rain.",
@@ -181,7 +182,6 @@
     },
     "Rockall": {
       "text": "Wind\nSouthwesterly veering westerly or northwesterly, 5 to 7, occasionally 4 in south, and gale 8 at first in north.\nSea state\nRough or very rough, occasionally high at first in north.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n04:00 (UTC) on Tue 01 Dec 2026\nSouthwesterly severe gale force 9 decreasing gale force 8 imminent",
       "wind": "Southwesterly veering westerly or northwesterly, 5 to 7, occasionally 4 in south, and gale 8 at first in north.",
       "sea_state": "Rough or very rough, occasionally high at first in north.",
       "weather": "Rain then showers.",
@@ -196,7 +196,7 @@
     },
     "Hebrides": {
       "text": "Wind\nCyclonic 7 to severe gale 9, becoming west 5 to 7.\nSea state\nRough or very rough, occasionally high at first.\nWeather\nRain then squally showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:49 (UTC) on Mon 30 Nov 2026\nGale now ceased but southwesterly severe gale force 9 expected later",
+      "gale_warning": "Gale warning\nIssued:\n09:48 (UTC) on Tue 01 Dec 2026\nSouthwesterly severe gale force 9 now decreased gale force 8",
       "wind": "Cyclonic 7 to severe gale 9, becoming west 5 to 7.",
       "sea_state": "Rough or very rough, occasionally high at first.",
       "weather": "Rain then squally showers.",
@@ -220,7 +220,7 @@
     },
     "Faeroes": {
       "text": "Wind\nSouth veering west or southwest, gale 8 to storm 10, decreasing 5 to 7.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain then squally showers.\nVisibility\nModerate, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n04:09 (UTC) on Tue 01 Dec 2026\nGale force 8 veering southwesterly and increasing severe gale force 9 imminent, increasing storm force 10 soon",
+      "gale_warning": "Gale warning\nIssued:\n09:48 (UTC) on Tue 01 Dec 2026\nSouthwesterly storm force 10 decreasing gale force 8 imminent",
       "wind": "South veering west or southwest, gale 8 to storm 10, decreasing 5 to 7.",
       "sea_state": "Very rough or high becoming rough or very rough.",
       "weather": "Rain then squally showers.",
@@ -228,7 +228,7 @@
     },
     "Southeast Iceland": {
       "text": "Wind\nCyclonic 4 to 6, increasing gale 8 to storm 10 in east, then becoming southwesterly 5 to 7.\nSea state\nRough or very rough.\nWeather\nRain then wintry showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n04:00 (UTC) on Tue 01 Dec 2026\nSouthwesterly storm force 10 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n09:48 (UTC) on Tue 01 Dec 2026\nStorm force 10 veering westerly and decreasing gale force 8 imminent",
       "wind": "Cyclonic 4 to 6, increasing gale 8 to storm 10 in east, then becoming southwesterly 5 to 7.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain then wintry showers.",
