@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-09T10:00:02Z",
+  "fetched_at": "2026-12-09T10:15:02Z",
   "issued": "Issued at: 05:05 (UTC) on Wed 09 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Wed 09 Dec 2026 to 06:00 (UTC) on Thu 10 Dec 2026",
   "general_synopsis": "High Biscay 1038 expected 100 miles west of FitzRoy 1035 by midnight tonight",
@@ -22,6 +22,7 @@
     },
     "South Utsire": {
       "text": "Wind\nNorthwesterly, 5 to 7, decreasing 3 to 5.\nSea state\nModerate or rough.\nWeather\nShowers.\nVisibility\nModerate or good.",
+      "gale_warning": "Gale warning\nIssued:\n09:58 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "Northwesterly, 5 to 7, decreasing 3 to 5.",
       "sea_state": "Moderate or rough.",
       "weather": "Showers.",
@@ -29,7 +30,6 @@
     },
     "Forties": {
       "text": "Wind\nNorthwest 5 to 7, occasionally gale 8 at first, becoming variable 2 to 4 later, then east or northeast 3 to 5 later.\nSea state\nModerate or rough.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor at first.",
-      "gale_warning": "Gale warning\nIssued:\n15:55 (UTC) on Tue 08 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "Northwest 5 to 7, occasionally gale 8 at first, becoming variable 2 to 4 later, then east or northeast 3 to 5 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain.",
@@ -37,7 +37,6 @@
     },
     "Cromarty": {
       "text": "Wind\nNorthwest 5 to 7, occasionally gale 8 at first, becoming variable 2 to 4 later, then east or northeast 3 to 5 later.\nSea state\nModerate or rough, but slight or moderate in east.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor at first.",
-      "gale_warning": "Gale warning\nIssued:\n15:55 (UTC) on Tue 08 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "Northwest 5 to 7, occasionally gale 8 at first, becoming variable 2 to 4 later, then east or northeast 3 to 5 later.",
       "sea_state": "Moderate or rough, but slight or moderate in east.",
       "weather": "Rain.",
@@ -66,6 +65,7 @@
     },
     "Fisher": {
       "text": "Wind\nWest or northwest 5 to 7, perhaps gale 8 later, decreasing 3 to 5 later.\nSea state\nModerate or rough, occasionally high for a time in northeast.\nWeather\nOccasional rain.\nVisibility\nModerate or good.",
+      "gale_warning": "Gale warning\nIssued:\n09:58 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "West or northwest 5 to 7, perhaps gale 8 later, decreasing 3 to 5 later.",
       "sea_state": "Moderate or rough, occasionally high for a time in northeast.",
       "weather": "Occasional rain.",
@@ -195,6 +195,7 @@
     },
     "Bailey": {
       "text": "Wind\nVariable 3 or less at first in south, otherwise cyclonic 3 to 5, increasing 5 to 7, perhaps gale 8 for a time later.\nSea state\nModerate or rough.\nWeather\nRain, then showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:58 (UTC) on Wed 09 Dec 2026\nEasterly gale force 8 expected soon",
       "wind": "Variable 3 or less at first in south, otherwise cyclonic 3 to 5, increasing 5 to 7, perhaps gale 8 for a time later.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain, then showers.",
