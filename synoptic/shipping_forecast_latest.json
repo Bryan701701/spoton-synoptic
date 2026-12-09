@@ -1,13 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-09T22:00:02Z",
+  "fetched_at": "2026-12-09T22:15:02Z",
   "issued": "Issued at: 17:25 (UTC) on Wed 09 Dec 2026",
   "valid": "For the period 18:00 (UTC) on Wed 09 Dec 2026 to 18:00 (UTC) on Thu 10 Dec 2026",
   "general_synopsis": "New low expected German Bight 999 by midday tomorrow. New high expected Southeast Iceland 1018 by same time",
   "areas": {
     "Viking": {
       "text": "Wind\nNorthwesterly 5 to 7, decreasing 4 for a time, perhaps gale 8 later.\nSea state\nModerate or rough, becoming rough or very rough later, occasionally high later in north.\nWeather\nWintry showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "Northwesterly 5 to 7, decreasing 4 for a time, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming rough or very rough later, occasionally high later in north.",
       "weather": "Wintry showers.",
@@ -15,6 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nNorthwesterly 5 to 7, decreasing 4 for a time, perhaps gale 8 later.\nSea state\nModerate or rough, becoming rough or very rough later, occasionally high later.\nWeather\nWintry showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "Northwesterly 5 to 7, decreasing 4 for a time, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming rough or very rough later, occasionally high later.",
       "weather": "Wintry showers.",
@@ -22,7 +24,7 @@
     },
     "South Utsire": {
       "text": "Wind\nNorthwesterly 5 to 7, occasionally gale 8 at first, decreasing 4 for a time, perhaps gale 8 later.\nSea state\nModerate or rough, becoming rough or very rough later.\nWeather\nWintry showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:58 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nGale now ceased, but northwesterly gale force 8 expected later",
       "wind": "Northwesterly 5 to 7, occasionally gale 8 at first, decreasing 4 for a time, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming rough or very rough later.",
       "weather": "Wintry showers.",
@@ -30,6 +32,7 @@
     },
     "Forties": {
       "text": "Wind\nNorthwest 4 to 6, becoming cyclonic 3 to 5 for a time, occasionally 7 later.\nSea state\nModerate or rough, occasionally very rough later in north.\nWeather\nRain, showers later.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "Northwest 4 to 6, becoming cyclonic 3 to 5 for a time, occasionally 7 later.",
       "sea_state": "Moderate or rough, occasionally very rough later in north.",
       "weather": "Rain, showers later.",
@@ -195,7 +198,6 @@
     },
     "Bailey": {
       "text": "Wind\nEasterly 6 to gale 8 at first in north, otherwise cyclonic 4 to 6, decreasing 3 at times later.\nSea state\nModerate or rough becoming rough or very rough.\nWeather\nOccasional rain.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:58 (UTC) on Wed 09 Dec 2026\nEasterly gale force 8 expected soon",
       "wind": "Easterly 6 to gale 8 at first in north, otherwise cyclonic 4 to 6, decreasing 3 at times later.",
       "sea_state": "Moderate or rough becoming rough or very rough.",
       "weather": "Occasional rain.",
@@ -203,6 +205,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nIn northeast, northwesterly 4 to 6, increasing 6 or 7 later, perhaps gale 8 later. In southwest, northerly or northeasterly, backing northwesterly later, 4 to 6.\nSea state\nIn northeast, rough or very rough, occasionally moderate in southeast. in southwest, rough or very rough occasionally moderate.\nWeather\nIn northeast, wintry showers. In southwest, showers.\nVisibility\nIn northeast, moderate or good. In southwest, good.",
+      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "In northeast, northwesterly 4 to 6, increasing 6 or 7 later, perhaps gale 8 later. In southwest, northerly or northeasterly, backing northwesterly later, 4 to 6.",
       "sea_state": "In northeast, rough or very rough, occasionally moderate in southeast. in southwest, rough or very rough occasionally moderate.",
       "weather": "In northeast, wintry showers. In southwest, showers.",
