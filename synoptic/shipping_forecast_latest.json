@@ -1,14 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-10T22:00:01Z",
+  "fetched_at": "2026-12-10T22:15:01Z",
   "issued": "Issued at: 17:25 (UTC) on Thu 10 Dec 2026",
   "valid": "For the period 18:00 (UTC) on Thu 10 Dec 2026 to 18:00 (UTC) on Fri 11 Dec 2026",
   "general_synopsis": "Atlantic high 1034 expected FitzRoy 1031 by midday tomorrow. New low expected Shannon 1020 by same time. Low German Bight 995 losing its identity",
   "areas": {
     "Viking": {
       "text": "Wind\nNortherly or northwesterly 6 to gale 8, decreasing 4 or 5.\nSea state\nRough or very rough, occasionally high.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:52 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "Northerly or northwesterly 6 to gale 8, decreasing 4 or 5.",
       "sea_state": "Rough or very rough, occasionally high.",
       "weather": "Squally showers.",
@@ -16,7 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nNortherly or northwesterly 6 to gale 8, decreasing 4 or 5.\nSea state\nRough or very rough, occasionally high, becoming moderate or rough later.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:52 (UTC) on Thu 10 Dec 2026\nGale force 8 veering northerly imminent",
       "wind": "Northerly or northwesterly 6 to gale 8, decreasing 4 or 5.",
       "sea_state": "Rough or very rough, occasionally high, becoming moderate or rough later.",
       "weather": "Squally showers.",
@@ -24,7 +24,7 @@
     },
     "South Utsire": {
       "text": "Wind\nNortherly or northwesterly 6 to gale 8, decreasing 4 or 5.\nSea state\nRough or very rough, occasionally high, becoming moderate or rough later.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nGale now ceased, but northwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:52 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "Northerly or northwesterly 6 to gale 8, decreasing 4 or 5.",
       "sea_state": "Rough or very rough, occasionally high, becoming moderate or rough later.",
       "weather": "Squally showers.",
@@ -32,7 +32,7 @@
     },
     "Forties": {
       "text": "Wind\nNortherly or northwesterly 6 to gale 8, decreasing 4 or 5.\nSea state\nRough or very rough, occasionally high.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:52 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "Northerly or northwesterly 6 to gale 8, decreasing 4 or 5.",
       "sea_state": "Rough or very rough, occasionally high.",
       "weather": "Squally showers.",
@@ -207,7 +207,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nNortherly or northwesterly 5 to 7, occasionally gale 8, becoming variable 2 to 4.\nSea state\nRough or very rough, occasionally high at first, becoming rough, occasionally moderate, later.\nWeather\nShowers, squally at first.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Wed 09 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:52 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "Northerly or northwesterly 5 to 7, occasionally gale 8, becoming variable 2 to 4.",
       "sea_state": "Rough or very rough, occasionally high at first, becoming rough, occasionally moderate, later.",
       "weather": "Showers, squally at first.",
