@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-10T10:00:02Z",
+  "fetched_at": "2026-12-10T10:15:02Z",
   "issued": "Issued at: 05:05 (UTC) on Thu 10 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Thu 10 Dec 2026 to 06:00 (UTC) on Fri 11 Dec 2026",
   "general_synopsis": "Frontal trough Bailey to Forties, expected Rockall to Thames by midnight tonight",
@@ -61,6 +61,7 @@
     },
     "Dogger": {
       "text": "Wind\nWest 4 to 6, becoming cyclonic, then north or northwest, 5 to 7, perhaps gale 8 later.\nSea state\nModerate or rough.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:57 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "West 4 to 6, becoming cyclonic, then north or northwest, 5 to 7, perhaps gale 8 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain then showers.",
@@ -76,6 +77,7 @@
     },
     "German Bight": {
       "text": "Wind\nCyclonic 4 to 6, becoming northwest 5 to 7, perhaps gale 8 later.\nSea state\nModerate or rough, becoming rough or very rough later.\nWeather\nRain then wintry showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:57 (UTC) on Thu 10 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "Cyclonic 4 to 6, becoming northwest 5 to 7, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming rough or very rough later.",
       "weather": "Rain then wintry showers.",
