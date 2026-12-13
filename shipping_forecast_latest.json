@@ -1,14 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-13T22:00:02Z",
+  "fetched_at": "2026-12-13T22:15:02Z",
   "issued": "Issued at: 17:25 (UTC) on Sun 13 Dec 2026",
   "valid": "For the period 18:00 (UTC) on Sun 13 Dec 2026 to 18:00 (UTC) on Mon 14 Dec 2026",
   "general_synopsis": "Lows German Bight 1003 and southern Norwegian Basin 994 both losing their identities",
   "areas": {
     "Viking": {
       "text": "Wind\nWesterly backing southerly or southwesterly, 4 to 6, increasing 7 to severe gale 9 later in east.\nSea state\nModerate or rough, occasionally very rough in northeast.\nWeather\nRain at times.\nVisibility\nGood, becoming moderate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n17:06 (UTC) on Sun 13 Dec 2026\nGale now ceased but southerly severe gale force 9 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nSoutherly gale force 8 expected soon",
       "wind": "Westerly backing southerly or southwesterly, 4 to 6, increasing 7 to severe gale 9 later in east.",
       "sea_state": "Moderate or rough, occasionally very rough in northeast.",
       "weather": "Rain at times.",
@@ -16,7 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nSoutherly or southeasterly 6 to gale 8, increasing severe gale 9 at times, but becoming cyclonic 4 to 6 for a time in west.\nSea state\nRough or very rough.\nWeather\nRain or snow.\nVisibility\nModerate or good, occasionally very poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Sun 13 Dec 2026\nSoutherly severe gale force 9 continuing",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nSoutherly severe gale force 9 now decreased gale force 8",
       "wind": "Southerly or southeasterly 6 to gale 8, increasing severe gale 9 at times, but becoming cyclonic 4 to 6 for a time in west.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain or snow.",
@@ -24,7 +24,7 @@
     },
     "South Utsire": {
       "text": "Wind\nSoutherly or southeasterly 6 to gale 8, increasing severe gale 9 at times, but becoming cyclonic 4 to 6 for a time in west.\nSea state\nModerate or rough.\nWeather\nRain or snow.\nVisibility\nModerate or good, occasionally very poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Sun 13 Dec 2026\nSoutheasterly gale force 8 increasing severe gale force 9 later",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nGale now ceased, but southeasterly gale force 8 expected soon",
       "wind": "Southerly or southeasterly 6 to gale 8, increasing severe gale 9 at times, but becoming cyclonic 4 to 6 for a time in west.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain or snow.",
@@ -198,7 +198,7 @@
     },
     "Bailey": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, increasing 7 or gale 8 later, then occasionally severe gale 9 later in west.\nSea state\nRough or very rough, becoming high later.\nWeather\nRain then showers.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Sun 13 Dec 2026\nSouthwesterly severe gale force 9 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nSouthwesterly gale force 8 expected soon, increasing severe gale force 9 later",
       "wind": "Southerly or southwesterly 5 to 7, increasing 7 or gale 8 later, then occasionally severe gale 9 later in west.",
       "sea_state": "Rough or very rough, becoming high later.",
       "weather": "Rain then showers.",
@@ -206,6 +206,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nSoutherly or southwesterly, backing southeasterly for a time, 4 to 6, increasing 7 later in west.\nSea state\nModerate or rough, becoming rough or very rough later.\nWeather\nRain then showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nSouthwesterly gale force 8 expected later",
       "wind": "Southerly or southwesterly, backing southeasterly for a time, 4 to 6, increasing 7 later in west.",
       "sea_state": "Moderate or rough, becoming rough or very rough later.",
       "weather": "Rain then showers.",
@@ -221,7 +222,7 @@
     },
     "Southeast Iceland": {
       "text": "Wind\nEasterly or southeasterly 6 to gale 8, occasionally severe gale 9 at first in far west, then veering southerly or southwesterly.\nSea state\nModerate or rough becoming rough or very rough, then becoming high later in south.\nWeather\nRain then showers.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:47 (UTC) on Sun 13 Dec 2026\nEasterly severe gale force 9 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Sun 13 Dec 2026\nEasterly severe gale force 9 decreasing gale force 8 imminent, veering southwesterly soon",
       "wind": "Easterly or southeasterly 6 to gale 8, occasionally severe gale 9 at first in far west, then veering southerly or southwesterly.",
       "sea_state": "Moderate or rough becoming rough or very rough, then becoming high later in south.",
       "weather": "Rain then showers.",
