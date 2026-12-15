@@ -1,13 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-15T10:00:02Z",
+  "fetched_at": "2026-12-15T10:15:02Z",
   "issued": "Issued at: 05:05 (UTC) on Tue 15 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Tue 15 Dec 2026 to 06:00 (UTC) on Wed 16 Dec 2026",
   "general_synopsis": "Low northern Iceland 967 expected sea area north Iceland 975 by midnight tonight",
   "areas": {
     "Viking": {
       "text": "Wind\nSoutherly or southwesterly 5 to 7, occasionally 4 in south, perhaps gale 8 later.\nSea state\nModerate or rough, occasionally very rough in north.\nWeather\nSqually showers then rain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:54 (UTC) on Tue 15 Dec 2026\nSouthwesterly gale force 8 expected later",
       "wind": "Southerly or southwesterly 5 to 7, occasionally 4 in south, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, occasionally very rough in north.",
       "weather": "Squally showers then rain.",
@@ -130,6 +131,7 @@
     },
     "FitzRoy": {
       "text": "Wind\nSouthwesterly 5 to 7, but 3 or 4 at first in southeast, veering westerly or northwesterly 4 to 6 except in southeast.\nSea state\nRough or very rough, occasionally moderate at first in far southeast.\nWeather\nRain.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:54 (UTC) on Tue 15 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "Southwesterly 5 to 7, but 3 or 4 at first in southeast, veering westerly or northwesterly 4 to 6 except in southeast.",
       "sea_state": "Rough or very rough, occasionally moderate at first in far southeast.",
       "weather": "Rain.",
@@ -188,7 +190,7 @@
     },
     "Hebrides": {
       "text": "Wind\nSouthwest 6 to gale 8.\nSea state\nVery rough or high, occasionally very high at first in far northwest.\nWeather\nThundery showers.\nVisibility\nModerate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:44 (UTC) on Mon 14 Dec 2026\nSouthwesterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n09:54 (UTC) on Tue 15 Dec 2026\nSouthwesterly gale force 8 increasing severe gale force 9 soon",
       "wind": "Southwest 6 to gale 8.",
       "sea_state": "Very rough or high, occasionally very high at first in far northwest.",
       "weather": "Thundery showers.",
@@ -204,7 +206,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nSouthwesterly 6 to gale 8.\nSea state\nModerate or rough in southeast, otherwise very rough or high, becoming rough or very rough later.\nWeather\nThundery showers.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Mon 14 Dec 2026\nSouthwesterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n09:54 (UTC) on Tue 15 Dec 2026\nSouthwesterly gale force 8 increasing severe gale force 9 soon",
       "wind": "Southwesterly 6 to gale 8.",
       "sea_state": "Moderate or rough in southeast, otherwise very rough or high, becoming rough or very rough later.",
       "weather": "Thundery showers.",
