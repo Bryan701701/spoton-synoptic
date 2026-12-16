@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-16T16:00:02Z",
+  "fetched_at": "2026-12-16T16:15:01Z",
   "issued": "Issued at: 11:30 (UTC) on Wed 16 Dec 2026",
   "valid": "For the period 12:00 (UTC) on Wed 16 Dec 2026 to 12:00 (UTC) on Thu 17 Dec 2026",
   "general_synopsis": "Atlantic low moving rather quickly east, expected just west of Rockall 971 by 0600 tomorrow. Lows north England 1007 and FitzRoy 1015 losing their identities",
@@ -57,7 +57,6 @@
     },
     "Dogger": {
       "text": "Wind\nIn northwest, cyclonic becoming southwesterly, 4 to 6. In southeast, cyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.\nSea state\nIn northwest, slight or moderate. in southeast, moderate or rough, becoming slight or moderate later.\nWeather\nIn northwest, showers. In southeast, occasional rain.\nVisibility\nIn northwest, good. In southeast, good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "In northwest, cyclonic becoming southwesterly, 4 to 6. In southeast, cyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.",
       "sea_state": "In northwest, slight or moderate. in southeast, moderate or rough, becoming slight or moderate later.",
       "weather": "In northwest, showers. In southeast, occasional rain.",
@@ -65,7 +64,6 @@
     },
     "Fisher": {
       "text": "Wind\nCyclonic mainly southwesterly, 6 to gale 8 at first in south, otherwise 4 to 6.\nSea state\nModerate or rough, becoming slight or moderate later.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "Cyclonic mainly southwesterly, 6 to gale 8 at first in south, otherwise 4 to 6.",
       "sea_state": "Moderate or rough, becoming slight or moderate later.",
       "weather": "Occasional rain.",
@@ -73,7 +71,6 @@
     },
     "German Bight": {
       "text": "Wind\nCyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.\nSea state\nModerate or rough, becoming slight or moderate later.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "Cyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.",
       "sea_state": "Moderate or rough, becoming slight or moderate later.",
       "weather": "Occasional rain.",
@@ -81,7 +78,6 @@
     },
     "Humber": {
       "text": "Wind\nCyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.\nSea state\nModerate or rough, becoming slight or moderate later.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "Cyclonic mainly southwesterly, 6 to gale 8, decreasing 4 to 6.",
       "sea_state": "Moderate or rough, becoming slight or moderate later.",
       "weather": "Occasional rain.",
@@ -117,6 +113,7 @@
     },
     "Plymouth": {
       "text": "Wind\nWest or northwest 3 to 5, backing south 6 or 7 later.\nSea state\nModerate or rough.\nWeather\nRain then showers.\nVisibility\nModerate or good.",
+      "gale_warning": "Gale warning\nIssued:\n16:00 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "West or northwest 3 to 5, backing south 6 or 7 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Rain then showers.",
@@ -124,6 +121,7 @@
     },
     "Biscay": {
       "text": "Wind\nCyclonic 5 to 7, decreasing 3 to 5, becoming southwesterly 5 to 7 later in northwest.\nSea state\nRough or very rough becoming moderate or rough.\nWeather\nRain or showers.\nVisibility\nGood, occasionally poor.\nTrafalgar (issued 00:15 UTC)\nWind\nSoutherly or southwesterly 3 to 5 veering westerly or northwesterly 4 to 6.\nSea state\nRough, occasionally moderate in southeast.\nWeather\nRain or showers, thundery at times.\nVisibility\nModerate or good, becoming poor for a time.",
+      "gale_warning": "Gale warning\nIssued:\n16:00 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected later",
       "wind": "Cyclonic 5 to 7, decreasing 3 to 5, becoming southwesterly 5 to 7 later in northwest.",
       "sea_state": "Rough or very rough becoming moderate or rough.",
       "weather": "Rain or showers.",
@@ -150,6 +148,7 @@
     },
     "Lundy": {
       "text": "Wind\nWest 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.\nSea state\nModerate or rough.\nWeather\nShowers, squally later.\nVisibility\nGood, occasionally poor later.",
+      "gale_warning": "Gale warning\nIssued:\n16:00 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "West 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Showers, squally later.",
@@ -157,6 +156,7 @@
     },
     "Fastnet": {
       "text": "Wind\nWest 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.\nSea state\nModerate or rough, becoming very rough later.\nWeather\nShowers, squally later.\nVisibility\nGood, occasionally poor later.",
+      "gale_warning": "Gale warning\nIssued:\n16:00 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "West 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming very rough later.",
       "weather": "Showers, squally later.",
@@ -164,6 +164,7 @@
     },
     "Irish Sea": {
       "text": "Wind\nWest 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nShowers, squally later.\nVisibility\nGood, occasionally poor later.",
+      "gale_warning": "Gale warning\nIssued:\n16:00 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "West 3 to 5, backing southwest 4 to 6, occasionally 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough later.",
       "weather": "Showers, squally later.",
@@ -226,7 +227,6 @@
     },
     "Southeast Iceland": {
       "text": "Wind\nCyclonic 6 to gale 8, decreasing 4 to 6, becoming variable 2 to 4 later.\nSea state\nRough or very rough, becoming moderate or rough later.\nWeather\nWintry showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nGale now ceased but southwesterly gale force 8 expected soon",
       "wind": "Cyclonic 6 to gale 8, decreasing 4 to 6, becoming variable 2 to 4 later.",
       "sea_state": "Rough or very rough, becoming moderate or rough later.",
       "weather": "Wintry showers.",
