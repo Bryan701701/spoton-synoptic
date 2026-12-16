@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-16T22:00:02Z",
+  "fetched_at": "2026-12-16T22:15:02Z",
   "issued": "Issued at: 17:25 (UTC) on Wed 16 Dec 2026",
   "valid": "For the period 18:00 (UTC) on Wed 16 Dec 2026 to 18:00 (UTC) on Thu 17 Dec 2026",
   "general_synopsis": "Atlantic low moving rather quickly east, expected just southwest of Bailey 971 by midday tomorrow. Low Southeast Iceland 979 expected northeast of Iceland 978 by same time",
@@ -29,6 +29,7 @@
     },
     "Forties": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough.\nWeather\nShowers.\nVisibility\nGood.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough.",
       "weather": "Showers.",
@@ -36,6 +37,7 @@
     },
     "Cromarty": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nShowers.\nVisibility\nGood.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough later.",
       "weather": "Showers.",
@@ -43,6 +45,7 @@
     },
     "Forth": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nShowers.\nVisibility\nGood.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough later.",
       "weather": "Showers.",
@@ -50,6 +53,7 @@
     },
     "Tyne": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nShowers.\nVisibility\nGood.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough later.",
       "weather": "Showers.",
@@ -57,6 +61,7 @@
     },
     "Dogger": {
       "text": "Wind\nIn northwest, southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later. In southeast, cyclonic, becoming southwesterly later, 4 to 6, increasing 7 at times.\nSea state\nIn northwest, slight or moderate, becoming moderate or rough later. in southeast, moderate, occasionally rough at first.\nWeather\nIn northwest, showers. In southeast, occasional rain.\nVisibility\nIn northwest, good. In southeast, good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "In northwest, southwesterly 4 to 6, backing southerly 6 or 7 later, perhaps gale 8 later. In southeast, cyclonic, becoming southwesterly later, 4 to 6, increasing 7 at times.",
       "sea_state": "In northwest, slight or moderate, becoming moderate or rough later. in southeast, moderate, occasionally rough at first.",
       "weather": "In northwest, showers. In southeast, occasional rain.",
@@ -106,6 +111,7 @@
     },
     "Portland": {
       "text": "Wind\nCyclonic, becoming south later, 5 to 7, decreasing 3 to 5 for a time.\nSea state\nModerate or rough, becoming slight or moderate for a time.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Cyclonic, becoming south later, 5 to 7, decreasing 3 to 5 for a time.",
       "sea_state": "Moderate or rough, becoming slight or moderate for a time.",
       "weather": "Rain then showers.",
@@ -172,7 +178,7 @@
     },
     "Shannon": {
       "text": "Wind\nSouthwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later.\nSea state\nRough or very rough, occasionally high later.\nWeather\nRain or squally showers.\nVisibility\nModerate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 imminent, veering northwesterly and increasing severe gale force 9 later",
       "wind": "Southwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later.",
       "sea_state": "Rough or very rough, occasionally high later.",
       "weather": "Rain or squally showers.",
@@ -180,7 +186,7 @@
     },
     "Rockall": {
       "text": "Wind\nSouthwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later, but decreasing 4 to 6 later in north.\nSea state\nRough or very rough, occasionally high later.\nWeather\nRain or squally showers.\nVisibility\nModerate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n11:03 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 imminent, veering northwesterly and increasing severe gale force 9 later",
       "wind": "Southwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later, but decreasing 4 to 6 later in north.",
       "sea_state": "Rough or very rough, occasionally high later.",
       "weather": "Rain or squally showers.",
@@ -188,7 +194,7 @@
     },
     "Malin": {
       "text": "Wind\nSouthwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later.\nSea state\nRough or very rough, occasionally high later.\nWeather\nRain or squally showers.\nVisibility\nModerate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:52 (UTC) on Wed 16 Dec 2026\nSoutherly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutherly severe gale force 9 expected soon",
       "wind": "Southwest 5 to 7, becoming cyclonic 6 to gale 8, perhaps severe gale 9 later.",
       "sea_state": "Rough or very rough, occasionally high later.",
       "weather": "Rain or squally showers.",
@@ -204,7 +210,7 @@
     },
     "Bailey": {
       "text": "Wind\nSouthwest 5 to 7, occasionally gale 8, becoming cyclonic 4 to 6, occasionally 7 later, perhaps gale 8 later.\nSea state\nRough or very rough.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nGale now ceased but northeasterly gale force 8 expected later",
       "wind": "Southwest 5 to 7, occasionally gale 8, becoming cyclonic 4 to 6, occasionally 7 later, perhaps gale 8 later.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain or squally showers.",
@@ -212,6 +218,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nSouthwest 5 to 7, becoming cyclonic 4 to 6, occasionally 7 later, perhaps gale 8 later.\nSea state\nRough or very rough.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:58 (UTC) on Wed 16 Dec 2026\nSoutheasterly gale force 8 expected later",
       "wind": "Southwest 5 to 7, becoming cyclonic 4 to 6, occasionally 7 later, perhaps gale 8 later.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain or squally showers.",
