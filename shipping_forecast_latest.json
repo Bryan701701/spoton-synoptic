@@ -1,13 +1,14 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-17T04:00:01Z",
+  "fetched_at": "2026-12-17T04:15:02Z",
   "issued": "Issued at: 00:15 (UTC) on Thu 17 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Thu 17 Dec 2026 to 06:00 (UTC) on Fri 18 Dec 2026",
   "general_synopsis": "Low 500 miles west of Rockall 974 expected northwest Rockall 973 by 1800 Thursday. Low Southeast Iceland 977 moving away steadily northeastwards",
   "areas": {
     "Viking": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 5 to 7 later, perhaps gale 8 later.\nSea state\nModerate or rough, becoming rough or very rough later.\nWeather\nShowers.\nVisibility\nGood, occasionally moderate.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nSoutheasterly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 5 to 7 later, perhaps gale 8 later.",
       "sea_state": "Moderate or rough, becoming rough or very rough later.",
       "weather": "Showers.",
@@ -15,6 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nSouthwesterly 4 to 6, backing southerly 5 to 7 later, perhaps gale 8 later.\nSea state\nModerate or rough.\nWeather\nShowers.\nVisibility\nGood, occasionally moderate.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nSoutheasterly gale force 8 expected later",
       "wind": "Southwesterly 4 to 6, backing southerly 5 to 7 later, perhaps gale 8 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Showers.",
@@ -104,6 +106,7 @@
     },
     "Wight": {
       "text": "Wind\nCyclonic becoming southwesterly 4 to 6, occasionally 3 at first, backing southerly 5 to 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor at first.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Cyclonic becoming southwesterly 4 to 6, occasionally 3 at first, backing southerly 5 to 7 later, perhaps gale 8 later.",
       "sea_state": "Slight or moderate, becoming moderate or rough later.",
       "weather": "Rain then showers.",
@@ -150,7 +153,7 @@
     },
     "Sole": {
       "text": "Wind\nWest or southwest 4 to 6 increasing 6 to gale 8, veering northwest 5 to 7 later.\nSea state\nRough or very rough, becoming high later in west.\nWeather\nRain or squally showers.\nVisibility\nModerate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:56 (UTC) on Wed 16 Dec 2026\nSouthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nSouthwesterly gale force 8 continuing",
       "wind": "West or southwest 4 to 6 increasing 6 to gale 8, veering northwest 5 to 7 later.",
       "sea_state": "Rough or very rough, becoming high later in west.",
       "weather": "Rain or squally showers.",
@@ -230,6 +233,7 @@
     },
     "Faeroes": {
       "text": "Wind\nSouthwest 5 to 7 becoming cyclonic 4 to 6.\nSea state\nRough or very rough.\nWeather\nSqually showers, then rain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nNortheasterly gale force 8 expected later",
       "wind": "Southwest 5 to 7 becoming cyclonic 4 to 6.",
       "sea_state": "Rough or very rough.",
       "weather": "Squally showers, then rain.",
@@ -237,6 +241,7 @@
     },
     "Southeast Iceland": {
       "text": "Wind\nCyclonic 4 to 6 becoming variable 2 to 4, then northeasterly 5 to 7 later, perhaps gale 8 later in south.\nSea state\nVery rough at first in southeast, otherwise moderate or rough.\nWeather\nWintry showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Thu 17 Dec 2026\nNortheasterly gale force 8 expected later",
       "wind": "Cyclonic 4 to 6 becoming variable 2 to 4, then northeasterly 5 to 7 later, perhaps gale 8 later in south.",
       "sea_state": "Very rough at first in southeast, otherwise moderate or rough.",
       "weather": "Wintry showers.",
