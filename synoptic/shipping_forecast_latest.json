@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-18T04:30:02Z",
+  "fetched_at": "2026-12-18T04:45:01Z",
   "issued": "Issued at: 00:15 (UTC) on Fri 18 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Fri 18 Dec 2026 to 06:00 (UTC) on Sat 19 Dec 2026",
   "general_synopsis": "Lows Rockall 973 and Bailey 972 losing their identities",
@@ -93,6 +93,7 @@
     },
     "Thames": {
       "text": "Wind\nSoutheast veering south or southwest, 5 to 7.\nSea state\nModerate or rough, occasionally slight.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n04:29 (UTC) on Fri 18 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southeast veering south or southwest, 5 to 7.",
       "sea_state": "Moderate or rough, occasionally slight.",
       "weather": "Occasional rain.",
@@ -100,6 +101,7 @@
     },
     "Dover": {
       "text": "Wind\nSoutheast veering south or southwest, 5 to 7.\nSea state\nModerate or rough, occasionally slight.\nWeather\nOccasional rain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n04:29 (UTC) on Fri 18 Dec 2026\nSoutherly gale force 8 expected later",
       "wind": "Southeast veering south or southwest, 5 to 7.",
       "sea_state": "Moderate or rough, occasionally slight.",
       "weather": "Occasional rain.",
@@ -153,7 +155,7 @@
     },
     "Sole": {
       "text": "Wind\nNorthwest backing west or southwest, 5 to 7, increasing 7 to severe gale 9 later.\nSea state\nVery rough or high, occasionally very high later in west.\nWeather\nRain or thundery showers.\nVisibility\nModerate or poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:53 (UTC) on Fri 18 Dec 2026\nSouthwesterly gale force 8 expected soon, veering westerly and increasing severe gale force 9 later",
+      "gale_warning": "Gale warning\nIssued:\n04:29 (UTC) on Fri 18 Dec 2026\nSouthwesterly severe gale force 9 expected soon, veering westerly and increasing storm force 10 later",
       "wind": "Northwest backing west or southwest, 5 to 7, increasing 7 to severe gale 9 later.",
       "sea_state": "Very rough or high, occasionally very high later in west.",
       "weather": "Rain or thundery showers.",
