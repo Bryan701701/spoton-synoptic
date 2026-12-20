@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-20T16:00:01Z",
+  "fetched_at": "2026-12-20T16:15:01Z",
   "issued": "Issued at: 11:30 (UTC) on Sun 20 Dec 2026",
   "valid": "For the period 12:00 (UTC) on Sun 20 Dec 2026 to 12:00 (UTC) on Mon 21 Dec 2026",
   "general_synopsis": "Low Wight 983 losing its identity",
@@ -30,7 +30,7 @@
     },
     "Forties": {
       "text": "Wind\nCyclonic 3 to 5 increasing 5 to 7, occasionally gale 8 at first, then becoming variable 2 to 4 later.\nSea state\nModerate or rough, occasionally very rough at first in west.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nNortherly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale force 8 now backed northwesterly",
       "wind": "Cyclonic 3 to 5 increasing 5 to 7, occasionally gale 8 at first, then becoming variable 2 to 4 later.",
       "sea_state": "Moderate or rough, occasionally very rough at first in west.",
       "weather": "Rain then showers.",
@@ -38,7 +38,7 @@
     },
     "Cromarty": {
       "text": "Wind\nNorthwest 6 to gale 8 becoming variable 2 to 4, then south 4 to 6 later.\nSea state\nModerate or rough, occasionally very rough at first in east, becoming slight or moderate.\nWeather\nRain at first.\nVisibility\nGood, occasionally poor at first.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nNortherly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale force 8 now backed northwesterly",
       "wind": "Northwest 6 to gale 8 becoming variable 2 to 4, then south 4 to 6 later.",
       "sea_state": "Moderate or rough, occasionally very rough at first in east, becoming slight or moderate.",
       "weather": "Rain at first.",
@@ -46,7 +46,7 @@
     },
     "Forth": {
       "text": "Wind\nNorthwest 6 to gale 8 becoming variable 2 to 4, then south 4 to 6 later.\nSea state\nModerate or rough, occasionally very rough at first in east, becoming slight or moderate.\nWeather\nRain at first.\nVisibility\nGood, occasionally poor at first.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nNortherly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale force 8 now backed northwesterly",
       "wind": "Northwest 6 to gale 8 becoming variable 2 to 4, then south 4 to 6 later.",
       "sea_state": "Moderate or rough, occasionally very rough at first in east, becoming slight or moderate.",
       "weather": "Rain at first.",
@@ -54,7 +54,7 @@
     },
     "Tyne": {
       "text": "Wind\nVariable 2 to 4, becoming northwest 6 to gale 8 for a time.\nSea state\nSlight or moderate becoming moderate or rough.\nWeather\nRain for a time.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nNortherly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale force 8 now backed northwesterly",
       "wind": "Variable 2 to 4, becoming northwest 6 to gale 8 for a time.",
       "sea_state": "Slight or moderate becoming moderate or rough.",
       "weather": "Rain for a time.",
@@ -112,7 +112,7 @@
     },
     "Portland": {
       "text": "Wind\nNorthwest 5 to 7, occasionally gale 8 at first, backing southwest 3 to 5 later, then increasing 6 later.\nSea state\nRough or very rough, becoming moderate or rough later.\nWeather\nShowers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "Northwest 5 to 7, occasionally gale 8 at first, backing southwest 3 to 5 later, then increasing 6 later.",
       "sea_state": "Rough or very rough, becoming moderate or rough later.",
       "weather": "Showers.",
@@ -128,7 +128,7 @@
     },
     "Biscay": {
       "text": "Wind\nNorthwest 7 to severe gale 9 decreasing 4 to 6, then backing southwest later.\nSea state\nHigh or very high becoming rough or very rough.\nWeather\nShowers, then rain later.\nVisibility\nModerate or poor, occasionally good.\nTrafalgar (issued 00:15 UTC)\nWind\nNorthwest 6 to gale 8 decreasing 3 to 5.\nSea state\nRough or very rough in southeast, otherwise high or very high becoming very rough.\nWeather\nShowers.\nVisibility\nPoor.",
-      "gale_warning": "Gale warning\nIssued:\n15:53 (UTC) on Sat 19 Dec 2026\nSevere gale force 9 increasing storm force 10 imminent, veering northwesterly and decreasing severe gale force 9 soon",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nNorthwesterly severe gale force 9 now decreased gale force 8",
       "wind": "Northwest 7 to severe gale 9 decreasing 4 to 6, then backing southwest later.",
       "sea_state": "High or very high becoming rough or very rough.",
       "weather": "Showers, then rain later.",
@@ -179,6 +179,7 @@
     },
     "Shannon": {
       "text": "Wind\nNorthwesterly 4 to 6 backing southerly or southwesterly 5 to 7, then veering westerly later.\nSea state\nHigh at first in southeast, otherwise rough or very rough.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nNorthwesterly gale force 8 expected later",
       "wind": "Northwesterly 4 to 6 backing southerly or southwesterly 5 to 7, then veering westerly later.",
       "sea_state": "High at first in southeast, otherwise rough or very rough.",
       "weather": "Rain.",
@@ -194,7 +195,7 @@
     },
     "Malin": {
       "text": "Wind\nNorthwesterly mainly 4 to 6, but 6 to gale 8 at first in east, then backing southerly or southwesterly 5 to 7, occasionally gale 8, then veering westerly later.\nSea state\nRough or very rough.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:53 (UTC) on Sun 20 Dec 2026\nNortherly severe gale force 9 decreasing gale force 8 imminent, backing southerly later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale now ceased but southerly gale force 8 expected soon",
       "wind": "Northwesterly mainly 4 to 6, but 6 to gale 8 at first in east, then backing southerly or southwesterly 5 to 7, occasionally gale 8, then veering westerly later.",
       "sea_state": "Rough or very rough.",
       "weather": "Rain.",
@@ -210,7 +211,7 @@
     },
     "Bailey": {
       "text": "Wind\nVariable 2 to 4 becoming cyclonic 6 to gale 8.\nSea state\nRough or very rough, becoming high later.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:59 (UTC) on Sat 19 Dec 2026\nGale now ceased, but southerly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nSoutherly gale force 8 imminent, increasing severe gale force 9 soon",
       "wind": "Variable 2 to 4 becoming cyclonic 6 to gale 8.",
       "sea_state": "Rough or very rough, becoming high later.",
       "weather": "Rain.",
@@ -218,7 +219,7 @@
     },
     "Fair Isle": {
       "text": "Wind\nNorthwest 6 to gale 8 becoming variable 2 to 4, then southeast 6 to gale 8 later.\nSea state\nRough or very rough becoming moderate or rough.\nWeather\nRain.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:53 (UTC) on Sun 20 Dec 2026\nNortherly gale force 8 continuing, backing southerly later",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Sun 20 Dec 2026\nGale now ceased but southerly gale force 8 expected later",
       "wind": "Northwest 6 to gale 8 becoming variable 2 to 4, then southeast 6 to gale 8 later.",
       "sea_state": "Rough or very rough becoming moderate or rough.",
       "weather": "Rain.",
