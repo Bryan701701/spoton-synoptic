@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-21T22:00:01Z",
+  "fetched_at": "2026-12-21T22:15:02Z",
   "issued": "Issued at: 17:25 (UTC) on Mon 21 Dec 2026",
   "valid": "For the period 18:00 (UTC) on Mon 21 Dec 2026 to 18:00 (UTC) on Tue 22 Dec 2026",
   "general_synopsis": "Low Bailey 970 expected Faeroes 987 by midday tomorrow",
@@ -128,7 +128,7 @@
     },
     "FitzRoy": {
       "text": "Wind\nIn southeast, westerly veering northwesterly 6 to gale 8, decreasing 4 to 6. In northwest, northwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.\nSea state\nIn southeast, rough or very rough. in northwest, rough or very rough.\nWeather\nIn southeast, rain or showers, perhaps thundery until later. In northwest, squally showers, rain later.\nVisibility\nIn southeast, good occasionally poor. In northwest, good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sun 20 Dec 2026\nNorthwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Mon 21 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "In southeast, westerly veering northwesterly 6 to gale 8, decreasing 4 to 6. In northwest, northwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.",
       "sea_state": "In southeast, rough or very rough. in northwest, rough or very rough.",
       "weather": "In southeast, rain or showers, perhaps thundery until later. In northwest, squally showers, rain later.",
@@ -139,7 +139,6 @@
     },
     "Sole": {
       "text": "Wind\nNorthwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.\nSea state\nRough or very rough.\nWeather\nSqually showers, rain later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:56 (UTC) on Sun 20 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "Northwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.",
       "sea_state": "Rough or very rough.",
       "weather": "Squally showers, rain later.",
@@ -154,7 +153,6 @@
     },
     "Fastnet": {
       "text": "Wind\nNorthwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.\nSea state\nRough or very rough, but moderate or rough in northeast.\nWeather\nSqually showers, rain later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:52 (UTC) on Mon 21 Dec 2026\nNorthwesterly gale force 8 expected soon",
       "wind": "Northwesterly 5 to 7, occasionally gale 8 at first, backing westerly or southwesterly 4 to 6 later.",
       "sea_state": "Rough or very rough, but moderate or rough in northeast.",
       "weather": "Squally showers, rain later.",
@@ -169,7 +167,6 @@
     },
     "Shannon": {
       "text": "Wind\nWest or northwest 6 to gale 8, backing southwest 5 to 7 later.\nSea state\nVery rough or high, becoming very rough later.\nWeather\nSqually showers, rain later.\nVisibility\nGood occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Mon 21 Dec 2026\nNorthwesterly gale force 8 continuing",
       "wind": "West or northwest 6 to gale 8, backing southwest 5 to 7 later.",
       "sea_state": "Very rough or high, becoming very rough later.",
       "weather": "Squally showers, rain later.",
@@ -216,6 +213,7 @@
     },
     "Faeroes": {
       "text": "Wind\nCyclonic, becoming southwest later, 5 to 7.\nSea state\nRough or very rough, but very rough or high until later in southwest.\nWeather\nRain or thundery showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Mon 21 Dec 2026\nWesterly gale force 8 expected soon",
       "wind": "Cyclonic, becoming southwest later, 5 to 7.",
       "sea_state": "Rough or very rough, but very rough or high until later in southwest.",
       "weather": "Rain or thundery showers.",
