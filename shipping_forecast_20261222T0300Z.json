@@ -1,0 +1,234 @@
+{
+  "source": "metoffice_shipping_forecast",
+  "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
+  "fetched_at": "2026-12-22T03:00:02Z",
+  "issued": "Issued at: 00:15 (UTC) on Tue 22 Dec 2026",
+  "valid": "For the period 06:00 (UTC) on Tue 22 Dec 2026 to 06:00 (UTC) on Wed 23 Dec 2026",
+  "general_synopsis": "Low north Bailey 975 expected 250 miles east of Iceland 989 by 1800 Tuesday",
+  "areas": {
+    "Viking": {
+      "text": "Wind\nSoutherly or southeasterly, veering southwesterly later, 5 to 7.\nSea state\nModerate or rough.\nWeather\nRain or showers.\nVisibility\nGood, occasionally poor.",
+      "wind": "Southerly or southeasterly, veering southwesterly later, 5 to 7.",
+      "sea_state": "Moderate or rough.",
+      "weather": "Rain or showers.",
+      "visibility": "Good, occasionally poor."
+    },
+    "North Utsire": {
+      "text": "Wind\nSoutherly or southeasterly, veering southwesterly later, 5 to 7, perhaps gale 8 for a time later.\nSea state\nModerate or rough.\nWeather\nRain or showers.\nVisibility\nGood, occasionally poor.",
+      "wind": "Southerly or southeasterly, veering southwesterly later, 5 to 7, perhaps gale 8 for a time later.",
+      "sea_state": "Moderate or rough.",
+      "weather": "Rain or showers.",
+      "visibility": "Good, occasionally poor."
+    },
+    "South Utsire": {
+      "text": "Wind\nSoutherly or southeasterly, veering southwesterly later, 5 to 7.\nSea state\nModerate or rough.\nWeather\nRain or showers.\nVisibility\nGood, occasionally poor.",
+      "wind": "Southerly or southeasterly, veering southwesterly later, 5 to 7.",
+      "sea_state": "Moderate or rough.",
+      "weather": "Rain or showers.",
+      "visibility": "Good, occasionally poor."
+    },
+    "Forties": {
+      "text": "Wind\nCyclonic 3 to 5 becoming west or southwest 4 to 6.\nSea state\nModerate or rough in east, slight or moderate in west.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor at first.",
+      "wind": "Cyclonic 3 to 5 becoming west or southwest 4 to 6.",
+      "sea_state": "Moderate or rough in east, slight or moderate in west.",
+      "weather": "Rain then showers.",
+      "visibility": "Good, occasionally poor at first."
+    },
+    "Cromarty": {
+      "text": "Wind\nCyclonic 3 to 5 becoming west or southwest 4 to 6.\nSea state\nSlight or moderate.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor at first.",
+      "wind": "Cyclonic 3 to 5 becoming west or southwest 4 to 6.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain then showers.",
+      "visibility": "Good, occasionally poor at first."
+    },
+    "Forth": {
+      "text": "Wind\nCyclonic 3 to 5 becoming west or southwest 4 to 6.\nSea state\nSlight or moderate.\nWeather\nRain then showers.\nVisibility\nGood, occasionally poor at first.",
+      "wind": "Cyclonic 3 to 5 becoming west or southwest 4 to 6.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain then showers.",
+      "visibility": "Good, occasionally poor at first."
+    },
+    "Tyne": {
+      "text": "Wind\nNorthwesterly, backing southwesterly later, 3 to 5.\nSea state\nSlight or moderate.\nWeather\nShowers at first.\nVisibility\nGood, occasionally moderate at first.",
+      "wind": "Northwesterly, backing southwesterly later, 3 to 5.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Showers at first.",
+      "visibility": "Good, occasionally moderate at first."
+    },
+    "Dogger": {
+      "text": "Wind\nIn west, northwesterly, backing southwesterly later, 3 to 5. In east, southerly 4 to 6 becoming cyclonic 3 to 5.\nSea state\nSlight or moderate.\nWeather\nIn west, showers at first. In east, rain or showers.\nVisibility\nIn west, good, occasionally moderate at first. In east, moderate or good, occasionally poor.",
+      "wind": "In west, northwesterly, backing southwesterly later, 3 to 5. In east, southerly 4 to 6 becoming cyclonic 3 to 5.",
+      "sea_state": "Slight or moderate.",
+      "weather": "In west, showers at first. In east, rain or showers.",
+      "visibility": "In west, good, occasionally moderate at first. In east, moderate or good, occasionally poor."
+    },
+    "Fisher": {
+      "text": "Wind\nSoutherly 4 to 6 becoming cyclonic 3 to 5.\nSea state\nSlight or moderate, becoming rough for a time in west.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "wind": "Southerly 4 to 6 becoming cyclonic 3 to 5.",
+      "sea_state": "Slight or moderate, becoming rough for a time in west.",
+      "weather": "Rain or showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "German Bight": {
+      "text": "Wind\nSoutherly 4 to 6 becoming cyclonic 3 to 5.\nSea state\nSlight or moderate.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "wind": "Southerly 4 to 6 becoming cyclonic 3 to 5.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain or showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Humber": {
+      "text": "Wind\nCyclonic becoming northwest 4 to 6, backing west 3 or 4 later.\nSea state\nSlight or moderate.\nWeather\nRain, becoming fair later.\nVisibility\nModerate or good, occasionally poor at first.",
+      "wind": "Cyclonic becoming northwest 4 to 6, backing west 3 or 4 later.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain, becoming fair later.",
+      "visibility": "Moderate or good, occasionally poor at first."
+    },
+    "Thames": {
+      "text": "Wind\nCyclonic becoming northwest 4 to 6, backing west 3 or 4 later.\nSea state\nSlight or moderate.\nWeather\nRain, becoming fair later.\nVisibility\nModerate or good, occasionally poor at first.",
+      "wind": "Cyclonic becoming northwest 4 to 6, backing west 3 or 4 later.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain, becoming fair later.",
+      "visibility": "Moderate or good, occasionally poor at first."
+    },
+    "Dover": {
+      "text": "Wind\nCyclonic becoming northwest 4 to 6, backing west 3 or 4 later.\nSea state\nSlight or moderate.\nWeather\nRain, becoming fair later.\nVisibility\nModerate or good, occasionally poor at first.",
+      "wind": "Cyclonic becoming northwest 4 to 6, backing west 3 or 4 later.",
+      "sea_state": "Slight or moderate.",
+      "weather": "Rain, becoming fair later.",
+      "visibility": "Moderate or good, occasionally poor at first."
+    },
+    "Wight": {
+      "text": "Wind\nNorthwest 5 to 7, backing west or southwest 3 to 5 later.\nSea state\nModerate or rough, becoming slight or moderate later.\nWeather\nShowers.\nVisibility\nGood, occasionally moderate.",
+      "wind": "Northwest 5 to 7, backing west or southwest 3 to 5 later.",
+      "sea_state": "Moderate or rough, becoming slight or moderate later.",
+      "weather": "Showers.",
+      "visibility": "Good, occasionally moderate."
+    },
+    "Portland": {
+      "text": "Wind\nNorthwest 5 to 7, backing west or southwest 3 to 5 later.\nSea state\nModerate or rough, becoming slight or moderate later.\nWeather\nShowers.\nVisibility\nGood, occasionally moderate.",
+      "wind": "Northwest 5 to 7, backing west or southwest 3 to 5 later.",
+      "sea_state": "Moderate or rough, becoming slight or moderate later.",
+      "weather": "Showers.",
+      "visibility": "Good, occasionally moderate."
+    },
+    "Plymouth": {
+      "text": "Wind\nNorthwest 5 to 7, backing west or southwest 3 to 5 later.\nSea state\nIn northeast, moderate or rough, becoming slight or moderate later, but in southwest, very rough, becoming rough later.\nWeather\nShowers.\nVisibility\nGood, occasionally moderate.",
+      "wind": "Northwest 5 to 7, backing west or southwest 3 to 5 later.",
+      "sea_state": "In northeast, moderate or rough, becoming slight or moderate later, but in southwest, very rough, becoming rough later.",
+      "weather": "Showers.",
+      "visibility": "Good, occasionally moderate."
+    },
+    "Biscay": {
+      "text": "Wind\nNorthwest 5 to 7, occasionally gale 8 at first, becoming variable 3 or 4 later.\nSea state\nRough or very rough.\nWeather\nShowers, squally at first.\nVisibility\nModerate or good.",
+      "gale_warning": "Gale warning\nIssued:\n09:52 (UTC) on Mon 21 Dec 2026\nWesterly gale force 8 imminent, veering northwesterly soon",
+      "wind": "Northwest 5 to 7, occasionally gale 8 at first, becoming variable 3 or 4 later.",
+      "sea_state": "Rough or very rough.",
+      "weather": "Showers, squally at first.",
+      "visibility": "Moderate or good."
+    },
+    "Trafalgar": {
+      "text": "Wind\nNorthwesterly veering northerly 4 or 5, increasing 6 at times in east.\nSea state\nModerate or rough.\nWeather\nOccasional rain at first.\nVisibility\nGood, occasionally moderate at first.",
+      "wind": "Northwesterly veering northerly 4 or 5, increasing 6 at times in east.",
+      "sea_state": "Moderate or rough.",
+      "weather": "Occasional rain at first.",
+      "visibility": "Good, occasionally moderate at first."
+    },
+    "FitzRoy": {
+      "text": "Wind\nIn southeast, northwesterly 5 to 7, occasionally gale 8 at first in north, becoming variable 3 or 4 later. In northwest, westerly or northwesterly, backing southwesterly for a time later, 4 to 6.\nSea state\nRough or very rough.\nWeather\nIn southeast, showers. In northwest, showers, then rain later.\nVisibility\nModerate or good, occasionally poor later in northwest.",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Mon 21 Dec 2026\nNorthwesterly gale force 8 continuing",
+      "wind": "In southeast, northwesterly 5 to 7, occasionally gale 8 at first in north, becoming variable 3 or 4 later. In northwest, westerly or northwesterly, backing southwesterly for a time later, 4 to 6.",
+      "sea_state": "Rough or very rough.",
+      "weather": "In southeast, showers. In northwest, showers, then rain later.",
+      "visibility": "Moderate or good, occasionally poor later in northwest."
+    },
+    "Sole": {
+      "text": "Wind\nWesterly or northwesterly, backing southwesterly for a time later, 4 to 6.\nSea state\nRough or very rough.\nWeather\nShowers, then rain later.\nVisibility\nModerate or good, occasionally poor later.",
+      "wind": "Westerly or northwesterly, backing southwesterly for a time later, 4 to 6.",
+      "sea_state": "Rough or very rough.",
+      "weather": "Showers, then rain later.",
+      "visibility": "Moderate or good, occasionally poor later."
+    },
+    "Lundy": {
+      "text": "Wind\nWesterly or northwesterly, backing southwesterly for a time later, 4 to 6.\nSea state\nModerate or rough.\nWeather\nShowers, then rain later.\nVisibility\nModerate or good, occasionally poor later.",
+      "wind": "Westerly or northwesterly, backing southwesterly for a time later, 4 to 6.",
+      "sea_state": "Moderate or rough.",
+      "weather": "Showers, then rain later.",
+      "visibility": "Moderate or good, occasionally poor later."
+    },
+    "Fastnet": {
+      "text": "Wind\nWesterly or northwesterly, backing southwesterly for a time later, 4 to 6.\nSea state\nModerate or rough in northeast, rough or very rough in southwest.\nWeather\nShowers, then rain later.\nVisibility\nModerate or good, occasionally poor later.",
+      "wind": "Westerly or northwesterly, backing southwesterly for a time later, 4 to 6.",
+      "sea_state": "Moderate or rough in northeast, rough or very rough in southwest.",
+      "weather": "Showers, then rain later.",
+      "visibility": "Moderate or good, occasionally poor later."
+    },
+    "Irish Sea": {
+      "text": "Wind\nNorthwest 4 to 6, backing southwest 5 to 7 later, perhaps gale 8 later.\nSea state\nSlight or moderate, becoming moderate or rough later.\nWeather\nShowers, then rain later.\nVisibility\nGood, occasionally poor later.",
+      "wind": "Northwest 4 to 6, backing southwest 5 to 7 later, perhaps gale 8 later.",
+      "sea_state": "Slight or moderate, becoming moderate or rough later.",
+      "weather": "Showers, then rain later.",
+      "visibility": "Good, occasionally poor later."
+    },
+    "Shannon": {
+      "text": "Wind\nNorthwesterly backing westerly or southwesterly, 4 to 6, occasionally 7 later, perhaps gale 8 later in northwest.\nSea state\nHigh becoming very rough, then becoming rough later in far southeast.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "wind": "Northwesterly backing westerly or southwesterly, 4 to 6, occasionally 7 later, perhaps gale 8 later in northwest.",
+      "sea_state": "High becoming very rough, then becoming rough later in far southeast.",
+      "weather": "Rain or showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Rockall": {
+      "text": "Wind\nWest or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain or squally showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Mon 21 Dec 2026\nSevere gale force 9 veering northwesterly and decreasing gale force 8 imminent",
+      "wind": "West or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.",
+      "sea_state": "Very rough or high becoming rough or very rough.",
+      "weather": "Rain or squally showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Malin": {
+      "text": "Wind\nWest or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain or squally showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:52 (UTC) on Mon 21 Dec 2026\nGale force 8 veering westerly imminent",
+      "wind": "West or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.",
+      "sea_state": "Very rough or high becoming rough or very rough.",
+      "weather": "Rain or squally showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Hebrides": {
+      "text": "Wind\nWest or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain or squally showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:52 (UTC) on Mon 21 Dec 2026\nGale force 8 veering southwesterly imminent, veering westerly soon",
+      "wind": "West or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.",
+      "sea_state": "Very rough or high becoming rough or very rough.",
+      "weather": "Rain or squally showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Bailey": {
+      "text": "Wind\nWest or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain or squally showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:52 (UTC) on Mon 21 Dec 2026\nSevere gale force 9 veering northwesterly and decreasing gale force 8 soon",
+      "wind": "West or northwest 6 to gale 8 backing west or southwest 4 to 6, then south or southwest 6 to gale 8 later.",
+      "sea_state": "Very rough or high becoming rough or very rough.",
+      "weather": "Rain or squally showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Fair Isle": {
+      "text": "Wind\nCyclonic becoming southwesterly 5 to 7, decreasing 4 at times.\nSea state\nModerate or rough in southeast, but in northwest, very rough or high becoming rough or very rough.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "wind": "Cyclonic becoming southwesterly 5 to 7, decreasing 4 at times.",
+      "sea_state": "Moderate or rough in southeast, but in northwest, very rough or high becoming rough or very rough.",
+      "weather": "Rain or showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Faeroes": {
+      "text": "Wind\nCyclonic becoming southwesterly 5 to 7, occasionally gale 8 in south and 4 in north.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nRain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n21:54 (UTC) on Mon 21 Dec 2026\nWesterly gale force 8 expected soon",
+      "wind": "Cyclonic becoming southwesterly 5 to 7, occasionally gale 8 in south and 4 in north.",
+      "sea_state": "Very rough or high becoming rough or very rough.",
+      "weather": "Rain or showers.",
+      "visibility": "Moderate or good, occasionally poor."
+    },
+    "Southeast Iceland": {
+      "text": "Wind\nCyclonic 3 to 5, occasionally 6 at first.\nSea state\nRough or very rough, becoming moderate or rough later.\nWeather\nShowers.\nVisibility\nGood, occasionally poor.",
+      "wind": "Cyclonic 3 to 5, occasionally 6 at first.",
+      "sea_state": "Rough or very rough, becoming moderate or rough later.",
+      "weather": "Showers.",
+      "visibility": "Good, occasionally poor."
+    }
+  }
+}
