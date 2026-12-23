@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-23T04:00:02Z",
+  "fetched_at": "2026-12-23T04:15:01Z",
   "issued": "Issued at: 00:15 (UTC) on Wed 23 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Wed 23 Dec 2026 to 06:00 (UTC) on Thu 24 Dec 2026",
   "general_synopsis": "New low expected 200 miles east of Iceland 985 by 1800 Wednesday",
@@ -15,6 +15,7 @@
     },
     "North Utsire": {
       "text": "Wind\nSoutherly or southwesterly, 5 to 7, perhaps gale 8 later.\nSea state\nModerate or rough.\nWeather\nShowers, rain for a time.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nSoutherly gale force 8 expected soon",
       "wind": "Southerly or southwesterly, 5 to 7, perhaps gale 8 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Showers, rain for a time.",
@@ -44,6 +45,7 @@
     },
     "Forth": {
       "text": "Wind\nWest or southwest 5 to 7.\nSea state\nSlight or moderate, occasionally rough later east.\nWeather\nRain, then showers.\nVisibility\nGood, occasionally poor at first.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nWesterly gale force 8 expected soon",
       "wind": "West or southwest 5 to 7.",
       "sea_state": "Slight or moderate, occasionally rough later east.",
       "weather": "Rain, then showers.",
@@ -51,6 +53,7 @@
     },
     "Tyne": {
       "text": "Wind\nWest or southwest 5 to 7.\nSea state\nSlight or moderate.\nWeather\nRain, then showers.\nVisibility\nGood, occasionally poor at first.",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nWesterly gale force 8 expected soon",
       "wind": "West or southwest 5 to 7.",
       "sea_state": "Slight or moderate.",
       "weather": "Rain, then showers.",
@@ -165,7 +168,7 @@
     },
     "Irish Sea": {
       "text": "Wind\nWest or southwest 5 to 7, perhaps gale 8 later.\nSea state\nModerate or rough.\nWeather\nOccasional rain at first.\nVisibility\nGood, occasionally poor at first.",
-      "gale_warning": "Gale warning\nIssued:\n23:37 (UTC) on Tue 22 Dec 2026\nGnc",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "West or southwest 5 to 7, perhaps gale 8 later.",
       "sea_state": "Moderate or rough.",
       "weather": "Occasional rain at first.",
@@ -181,7 +184,7 @@
     },
     "Rockall": {
       "text": "Wind\nWest or southwest 6 to gale 8, perhaps severe gale 9 later.\nSea state\nRough or very rough, becoming very rough or high later, occasionally very high later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:56 (UTC) on Tue 22 Dec 2026\nGale now ceased, but southwesterly gale force 8 expected soon",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nSouthwesterly gale force 8 increasing severe gale force 9 soon",
       "wind": "West or southwest 6 to gale 8, perhaps severe gale 9 later.",
       "sea_state": "Rough or very rough, becoming very rough or high later, occasionally very high later.",
       "weather": "Rain or squally showers.",
@@ -189,7 +192,6 @@
     },
     "Malin": {
       "text": "Wind\nWest or southwest 6 to gale 8.\nSea state\nRough or very rough, becoming very rough or high later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n03:58 (UTC) on Tue 22 Dec 2026\nGale now ceased but southwesterly gale force 8 expected later",
       "wind": "West or southwest 6 to gale 8.",
       "sea_state": "Rough or very rough, becoming very rough or high later.",
       "weather": "Rain or squally showers.",
@@ -205,7 +207,7 @@
     },
     "Bailey": {
       "text": "Wind\nWest or southwest 6 to gale 8, perhaps severe gale 9 later.\nSea state\nRough or very rough, becoming very rough or high later, occasionally very high later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:56 (UTC) on Tue 22 Dec 2026\nGale now ceased, but southwesterly gale force 8 expected later",
+      "gale_warning": "Gale warning\nIssued:\n03:55 (UTC) on Wed 23 Dec 2026\nSouthwesterly gale force 8 increasing severe gale force 9 soon",
       "wind": "West or southwest 6 to gale 8, perhaps severe gale 9 later.",
       "sea_state": "Rough or very rough, becoming very rough or high later, occasionally very high later.",
       "weather": "Rain or squally showers.",
