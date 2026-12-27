@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-27T10:00:01Z",
+  "fetched_at": "2026-12-27T10:15:02Z",
   "issued": "Issued at: 05:05 (UTC) on Sun 27 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Sun 27 Dec 2026 to 06:00 (UTC) on Mon 28 Dec 2026",
   "general_synopsis": "New low moving steadily east, expected Norwegian Basin 981 by midnight tonight",
@@ -16,6 +16,7 @@
     },
     "North Utsire": {
       "text": "Wind\nWesterly backing southwesterly, 4 to 6, veering westerly 6 or 7.\nSea state\nRough, occasionally moderate, becoming mainly very rough later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:55 (UTC) on Sun 27 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "Westerly backing southwesterly, 4 to 6, veering westerly 6 or 7.",
       "sea_state": "Rough, occasionally moderate, becoming mainly very rough later.",
       "weather": "Rain or squally showers.",
@@ -23,6 +24,7 @@
     },
     "South Utsire": {
       "text": "Wind\nWesterly backing southwesterly, 4 to 6, veering westerly 6 or 7.\nSea state\nRough, becoming mainly very rough later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:55 (UTC) on Sun 27 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "Westerly backing southwesterly, 4 to 6, veering westerly 6 or 7.",
       "sea_state": "Rough, becoming mainly very rough later.",
       "weather": "Rain or squally showers.",
@@ -69,6 +71,7 @@
     },
     "Fisher": {
       "text": "Wind\nWest 5 to 7, backing southwest 6 or 7, veering west later.\nSea state\nRough, occasionally very rough later.\nWeather\nRain or squally showers.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n09:55 (UTC) on Sun 27 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "West 5 to 7, backing southwest 6 or 7, veering west later.",
       "sea_state": "Rough, occasionally very rough later.",
       "weather": "Rain or squally showers.",
