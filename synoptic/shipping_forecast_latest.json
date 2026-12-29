@@ -1,14 +1,13 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-29T04:00:02Z",
+  "fetched_at": "2026-12-29T04:15:02Z",
   "issued": "Issued at: 00:15 (UTC) on Tue 29 Dec 2026",
   "valid": "For the period 06:00 (UTC) on Tue 29 Dec 2026 to 06:00 (UTC) on Wed 30 Dec 2026",
   "general_synopsis": "New low expected Bailey 982 by 1800 Tuesday",
   "areas": {
     "Viking": {
       "text": "Wind\nWesterly 6 to gale 8, decreasing 4 to 6, backing southwesterly 3 to 5 later.\nSea state\nRough or very rough, becoming moderate or rough later.\nWeather\nSqually thundery showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "Westerly 6 to gale 8, decreasing 4 to 6, backing southwesterly 3 to 5 later.",
       "sea_state": "Rough or very rough, becoming moderate or rough later.",
       "weather": "Squally thundery showers.",
@@ -16,7 +15,6 @@
     },
     "North Utsire": {
       "text": "Wind\nWesterly 6 to gale 8, decreasing 4 to 6, backing southwesterly 3 to 5 later.\nSea state\nRough or very rough, becoming moderate or rough later.\nWeather\nSqually thundery showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:50 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "Westerly 6 to gale 8, decreasing 4 to 6, backing southwesterly 3 to 5 later.",
       "sea_state": "Rough or very rough, becoming moderate or rough later.",
       "weather": "Squally thundery showers.",
@@ -40,7 +38,6 @@
     },
     "Cromarty": {
       "text": "Wind\nWest 6 or 7, occasionally gale 8 at first, backing southwest 4 to 6 later.\nSea state\nModerate or rough, becoming slight or moderate in west.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "West 6 or 7, occasionally gale 8 at first, backing southwest 4 to 6 later.",
       "sea_state": "Moderate or rough, becoming slight or moderate in west.",
       "weather": "Squally showers.",
@@ -48,7 +45,6 @@
     },
     "Forth": {
       "text": "Wind\nWest 6 or 7, occasionally gale 8 at first, backing southwest 4 to 6 later.\nSea state\nModerate or rough, becoming slight or moderate.\nWeather\nSqually showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:50 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 expected soon",
       "wind": "West 6 or 7, occasionally gale 8 at first, backing southwest 4 to 6 later.",
       "sea_state": "Moderate or rough, becoming slight or moderate.",
       "weather": "Squally showers.",
@@ -210,7 +206,6 @@
     },
     "Bailey": {
       "text": "Wind\nWesterly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later, occasionally 7 later in south.\nSea state\nVery rough or high, becoming mainly very rough.\nWeather\nSqually thundery showers, perhaps wintry later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "Westerly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later, occasionally 7 later in south.",
       "sea_state": "Very rough or high, becoming mainly very rough.",
       "weather": "Squally thundery showers, perhaps wintry later.",
@@ -218,7 +213,6 @@
     },
     "Fair Isle": {
       "text": "Wind\nWesterly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later.\nSea state\nVery rough or high, becoming rough or very rough.\nWeather\nSqually thundery showers, perhaps wintry later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "Westerly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later.",
       "sea_state": "Very rough or high, becoming rough or very rough.",
       "weather": "Squally thundery showers, perhaps wintry later.",
@@ -226,7 +220,6 @@
     },
     "Faeroes": {
       "text": "Wind\nWesterly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later.\nSea state\nVery rough or high, becoming rough or very rough.\nWeather\nSqually thundery showers, perhaps wintry later.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
       "wind": "Westerly 6 to gale 8, backing southwesterly 4 to 6, becoming cyclonic later.",
       "sea_state": "Very rough or high, becoming rough or very rough.",
       "weather": "Squally thundery showers, perhaps wintry later.",
@@ -234,7 +227,7 @@
     },
     "Southeast Iceland": {
       "text": "Wind\nWesterly 6 to gale 8, becoming variable 2 to 4, then northeasterly 5 to 7 later, occasionally gale 8 later in west.\nSea state\nVery rough or high becoming rough or very rough.\nWeather\nWintry thundery showers.\nVisibility\nGood, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n21:51 (UTC) on Mon 28 Dec 2026\nWesterly gale force 8 continuing",
+      "gale_warning": "Gale warning\nIssued:\n03:59 (UTC) on Tue 29 Dec 2026\nGale now ceased but northeasterly gale force 8 expected later",
       "wind": "Westerly 6 to gale 8, becoming variable 2 to 4, then northeasterly 5 to 7 later, occasionally gale 8 later in west.",
       "sea_state": "Very rough or high becoming rough or very rough.",
       "weather": "Wintry thundery showers.",
