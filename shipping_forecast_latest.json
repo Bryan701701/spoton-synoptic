@@ -1,7 +1,7 @@
 {
   "source": "metoffice_shipping_forecast",
   "source_url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea/shipping-forecast",
-  "fetched_at": "2026-12-29T16:00:01Z",
+  "fetched_at": "2026-12-29T16:15:01Z",
   "issued": "Issued at: 11:30 (UTC) on Tue 29 Dec 2026",
   "valid": "For the period 12:00 (UTC) on Tue 29 Dec 2026 to 12:00 (UTC) on Wed 30 Dec 2026",
   "general_synopsis": "Developing Atlantic low moving steadily east, expected Bailey 979 by 0600 tomorrow",
@@ -85,6 +85,7 @@
     },
     "Thames": {
       "text": "Wind\nWest or southwest 5 to 7, decreasing 4 at times, but then perhaps gale 8 for a time later.\nSea state\nModerate or rough, occasionally slight in west.\nWeather\nShowers, and squally rain for a time.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "West or southwest 5 to 7, decreasing 4 at times, but then perhaps gale 8 for a time later.",
       "sea_state": "Moderate or rough, occasionally slight in west.",
       "weather": "Showers, and squally rain for a time.",
@@ -92,6 +93,7 @@
     },
     "Dover": {
       "text": "Wind\nWest or southwest 5 to 7, decreasing 4 at times, but then perhaps gale 8 for a time later.\nSea state\nModerate or rough.\nWeather\nShowers, and squally rain for a time.\nVisibility\nGood, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nSouthwesterly gale force 8 expected soon",
       "wind": "West or southwest 5 to 7, decreasing 4 at times, but then perhaps gale 8 for a time later.",
       "sea_state": "Moderate or rough.",
       "weather": "Showers, and squally rain for a time.",
@@ -130,6 +132,7 @@
     },
     "FitzRoy": {
       "text": "Wind\nIn south, northeasterly backing northwesterly 3 to 5, becoming cyclonic 4 to 6 later. In north, westerly or southwesterly 4 to 6, veering northwesterly 5 to 7 later.\nSea state\nIn south, moderate or rough. in north, rough or very rough, becoming high later in far northwest.\nWeather\nIn south, rain later. In north, rain or showers.\nVisibility\nIn south, good, occasionally poor later. In north, moderate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "In south, northeasterly backing northwesterly 3 to 5, becoming cyclonic 4 to 6 later. In north, westerly or southwesterly 4 to 6, veering northwesterly 5 to 7 later.",
       "sea_state": "In south, moderate or rough. in north, rough or very rough, becoming high later in far northwest.",
       "weather": "In south, rain later. In north, rain or showers.",
@@ -137,6 +140,7 @@
     },
     "Sole": {
       "text": "Wind\nWest or southwest 5 to 7, perhaps gale 8 later.\nSea state\nRough or very rough, becoming very rough or high later.\nWeather\nSqually rain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "West or southwest 5 to 7, perhaps gale 8 later.",
       "sea_state": "Rough or very rough, becoming very rough or high later.",
       "weather": "Squally rain or showers.",
@@ -151,6 +155,7 @@
     },
     "Fastnet": {
       "text": "Wind\nWest or southwest 5 to 7, perhaps gale 8 later.\nSea state\nModerate or rough in northeast, but in southwest, rough or very rough, becoming very rough or high later.\nWeather\nSqually rain or showers.\nVisibility\nModerate or good, occasionally poor.",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nWesterly gale force 8 expected later",
       "wind": "West or southwest 5 to 7, perhaps gale 8 later.",
       "sea_state": "Moderate or rough in northeast, but in southwest, rough or very rough, becoming very rough or high later.",
       "weather": "Squally rain or showers.",
@@ -189,7 +194,7 @@
     },
     "Hebrides": {
       "text": "Wind\nIn south, westerly or southwesterly 6 to gale 8, occasionally 5 at first, then increasing severe gale 9 at times. In north, westerly or southwesterly 5 to 7 becoming cyclonic 3 to 5.\nSea state\nIn south, rough or very rough at first in east, otherwise very rough or high. in north, rough or very rough.\nWeather\nSqually showers, wintry at times.\nVisibility\nIn south, moderate or poor. In north, moderate or good, occasionally poor.",
-      "gale_warning": "Gale warning\nIssued:\n09:50 (UTC) on Tue 29 Dec 2026\nGale now ceased but westerly severe gale force 9 expected later",
+      "gale_warning": "Gale warning\nIssued:\n15:58 (UTC) on Tue 29 Dec 2026\nWesterly gale force 8 expected soon",
       "wind": "In south, westerly or southwesterly 6 to gale 8, occasionally 5 at first, then increasing severe gale 9 at times. In north, westerly or southwesterly 5 to 7 becoming cyclonic 3 to 5.",
       "sea_state": "In south, rough or very rough at first in east, otherwise very rough or high. in north, rough or very rough.",
       "weather": "Squally showers, wintry at times.",
